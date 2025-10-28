@@ -6,7 +6,7 @@ const quizData = [
   },
   {
     question: "はせがわさんの年齢は？",
-    options: ["4歳", "60歳くらい", "30歳", "70歳"],
+    options: ["4歳", "60歳くらい", "100歳", "250歳"],
     answer: 1
   },
   {
@@ -50,3 +50,4 @@ function checkAnswers() {
   alert(`あなたの正解数は ${score} / ${quizData.length} です！`);
 
 }
+
